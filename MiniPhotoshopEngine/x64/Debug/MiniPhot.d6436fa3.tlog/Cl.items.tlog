@@ -1,0 +1,11 @@
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\dllmain.cpp;C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\x64\Debug\dllmain.obj
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\Image.cpp;C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\x64\Debug\Image.obj
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\ImageBasicOps.cpp;C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\x64\Debug\ImageBasicOps.obj
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\ImageEnhancement.cpp;C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\x64\Debug\ImageEnhancement.obj
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\ImageFiltering.cpp;C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\x64\Debug\ImageFiltering.obj
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\ImageGeometry.cpp;C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\x64\Debug\ImageGeometry.obj
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\ImageHistogram.cpp;C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\x64\Debug\ImageHistogram.obj
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\ImageIO.cpp;C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\x64\Debug\ImageIO.obj
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\ImagePPM.cpp;C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\x64\Debug\ImagePPM.obj
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\MiniPhotoshopAPI.cpp;C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\x64\Debug\MiniPhotoshopAPI.obj
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\pch.cpp;C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\x64\Debug\pch.obj

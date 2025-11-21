@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MiniPhotoshopEngine/MiniPhotoshopEngine.vcxproj" Id="d6436fa3-6a01-4082-ae7c-0055d73cbafd" />
+  <Project Path="MiniPhotoshopGUI/MiniPhotoshopGUI.csproj" Id="f4f266db-4f20-4134-8c70-41b02ba73bd1" />
+</Solution>

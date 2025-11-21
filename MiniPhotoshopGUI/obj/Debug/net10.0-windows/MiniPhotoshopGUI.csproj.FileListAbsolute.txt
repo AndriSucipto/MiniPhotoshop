@@ -1,0 +1,17 @@
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopGUI\bin\Debug\net10.0-windows\MiniPhotoshopGUI.exe
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopGUI\bin\Debug\net10.0-windows\MiniPhotoshopGUI.deps.json
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopGUI\bin\Debug\net10.0-windows\MiniPhotoshopGUI.runtimeconfig.json
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopGUI\bin\Debug\net10.0-windows\MiniPhotoshopGUI.dll
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopGUI\bin\Debug\net10.0-windows\MiniPhotoshopGUI.pdb
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopGUI\obj\Debug\net10.0-windows\MiniPhotoshopGUI.MainForm.resources
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopGUI\obj\Debug\net10.0-windows\MiniPhotoshopGUI.MainForm2.resources
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopGUI\obj\Debug\net10.0-windows\MiniPhotoshopGUI.csproj.GenerateResource.cache
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopGUI\obj\Debug\net10.0-windows\MiniPhotoshopGUI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopGUI\obj\Debug\net10.0-windows\MiniPhotoshopGUI.AssemblyInfoInputs.cache
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopGUI\obj\Debug\net10.0-windows\MiniPhotoshopGUI.AssemblyInfo.cs
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopGUI\obj\Debug\net10.0-windows\MiniPhotoshopGUI.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopGUI\obj\Debug\net10.0-windows\MiniPhotoshopGUI.dll
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopGUI\obj\Debug\net10.0-windows\refint\MiniPhotoshopGUI.dll
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopGUI\obj\Debug\net10.0-windows\MiniPhotoshopGUI.pdb
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopGUI\obj\Debug\net10.0-windows\MiniPhotoshopGUI.genruntimeconfig.cache
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopGUI\obj\Debug\net10.0-windows\ref\MiniPhotoshopGUI.dll

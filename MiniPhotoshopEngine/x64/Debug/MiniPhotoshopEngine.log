@@ -1,0 +1,21 @@
+﻿  pch.cpp
+  dllmain.cpp
+  Image.cpp
+  ImageBasicOps.cpp
+  ImageEnhancement.cpp
+  ImageFiltering.cpp
+  ImageGeometry.cpp
+  ImageHistogram.cpp
+  ImageIO.cpp
+  ImagePPM.cpp
+  MiniPhotoshopAPI.cpp
+C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\MiniPhotoshopAPI.cpp(1,9): warning C4603: '_CRT_SECURE_NO_WARNINGS': macro is not defined or definition is different after precompiled header use
+  (compiling source file '/MiniPhotoshopAPI.cpp')
+      C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\MiniPhotoshopAPI.cpp(1,9):
+      Add macro to precompiled header instead of defining here
+      C:\Users\LENOVO\source\repos\MiniPhotoshop\MiniPhotoshopEngine\MiniPhotoshopAPI.cpp(2,1):
+      use of precompiled header
+  
+  Generating Code...
+     Creating library C:\Users\LENOVO\source\repos\MiniPhotoshop\x64\Debug\MiniPhotoshopEngine.lib and object C:\Users\LENOVO\source\repos\MiniPhotoshop\x64\Debug\MiniPhotoshopEngine.exp
+  MiniPhotoshopEngine.vcxproj -> C:\Users\LENOVO\source\repos\MiniPhotoshop\x64\Debug\MiniPhotoshopEngine.dll
